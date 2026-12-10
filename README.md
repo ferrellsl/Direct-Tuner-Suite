@@ -50,9 +50,11 @@ On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open
 
 - **Put all your tuners on the same antenna,** with a splitter (an amplified one if the signal is weak).
   A tuner on a weaker antenna is the one that shows "No signal" when the pool picks it.
-- **Encrypted (DRM) channels** are listed with (DRM) after the name but can't play or record; choosing
-  one says which app can show it. If a station adds or drops encryption, scan for channels on that tuner
-  again and the recorder picks up the change within an hour.
+- **Encrypted (DRM) channels can't be played or recorded with the suite.** They're listed in the channel
+  list and guide with (DRM) after the name. To watch or record them, use the app that came with your
+  tuner (the HDHomeRun app, GTMEDIA's HDTV Player, or the ADTH box's own TV app). If a station adds or
+  drops encryption, scan for channels on that tuner again and the recorder picks up the change within an
+  hour.
 
 ## Questions and problems
 
