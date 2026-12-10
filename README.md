@@ -28,7 +28,7 @@ don't install the suite:** keep using NextPVR, or whatever back-end you use now.
 
 ## What it installs
 
-On **one Windows PC**, the one that stays on:
+On **one Windows PC**, the one that stays on 24/7 as your server/DVR recorder and home for your EPG guide:
 
 - **[Direct Tuner Recorder](https://github.com/ferrellsl/Direct-Tuner-Recorder):** records with Kodi
   closed, and shares its timers, recordings and tuners with every Kodi in the house.
