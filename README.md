@@ -58,7 +58,7 @@ so that the X1's player app will share the tuner.  It isn't needed for any othe 
   hour.
 - **Decide which EPG guide service you want to use before installing.** Gracenote will give you the most
   comprehensive guide including extended metadata and images but requires you to set up a free account with
-  as user ID and a password.  Use TvTv.us for a basic EPG that only requires you to enter your zip code for
+  a user ID and a password.  Use TvTv.us for a basic EPG that only requires you to enter your zip code for
   the correct channel lineup.
 
 ## Questions and problems
