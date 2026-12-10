@@ -55,6 +55,10 @@ On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open
   tuner (the HDHomeRun app, GTMEDIA's HDTV Player, or the ADTH box's own TV app). If a station adds or
   drops encryption, scan for channels on that tuner again and the recorder picks up the change within an
   hour.
+- **Decide which EPG guide service you want to use before installing.** Gracenote will give you the most
+  comprehensive guide including extended metadata and images but requires you to set up a free account with
+  as user ID and a password.  Use TvTv.us for a basic EPG that only requires you to enter your zip code for
+  the correct channel lineup.
 
 ## Questions and problems
 
