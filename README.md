@@ -44,7 +44,8 @@ On **one Windows PC**, the one that stays on 24/7 as your server/DVR recorder an
 On **every other TV, phone or PC:** install [Kodi with AC-4 audio](https://github.com/ferrellsl/kodi-ac4/releases/latest)
 for Windows, Android, Fire TV or Linux. It finds the recorder by itself.
 
-On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open it once.
+On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open it once.  This is necessary 
+so that the X1's player app will share the tuner.  It isn't needed for any othe device.
 
 ## Tips
 
