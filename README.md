@@ -37,8 +37,9 @@ On **one Windows PC**, the one that stays on:
 - **GT Media Tuner:** puts an ADTH box or an HDTV Mate stick on the network, if you have one, with a
   status page that shows every tuner and scans for channels.
 - **[Kodi 21.3 with AC-4 audio](https://github.com/ferrellsl/kodi-ac4)**, with
-  [Direct Tuner PVR](https://github.com/ferrellsl/Direct-Tuner-PVR) built in and turned on. Optional, for
-  a PC that's only a server.
+  [Direct Tuner PVR](https://github.com/ferrellsl/Direct-Tuner-PVR) built in and turned on, if you also
+  want to watch TV on this PC. The DVR doesn't need it: the recorder records with Kodi closed, so a PC
+  that's only your DVR server can skip Kodi.
 
 On **every other TV, phone or PC:** install [Kodi with AC-4 audio](https://github.com/ferrellsl/kodi-ac4/releases/latest)
 for Windows, Android, Fire TV or Linux. It finds the recorder by itself.
