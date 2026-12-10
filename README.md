@@ -1,0 +1,62 @@
+# Direct Tuner Suite
+
+Free over-the-air TV on Windows and Kodi, from the tuners on your network: live TV, a DVR and a TV guide,
+with no subscription and no server software to piece together. One Windows setup installs everything.
+
+> **Coming soon.** The first release isn't out yet. Watch this repository (**Watch** > **Custom** >
+> **Releases**) to hear when it is.
+
+## Tuners
+
+Use any of these, on their own or in any combination. Every tuner joins one pool, so a channel that two
+tuners receive can play or record from either, and a recording moves to another tuner if the first
+one stops.
+
+| Tuner | Channels | How it joins |
+|---|---|---|
+| **SiliconDust HDHomeRun** (any model) | ATSC 1.0, and ATSC 3.0 on 4K models | Found on the network; nothing to install |
+| **GTMEDIA HDTV Converter X1** | ATSC 3.0 | The GT Media Tuner app on the X1 makes it a network tuner (download in each release) |
+| **ADTH ATSC 3.0 box** | ATSC 3.0 | GT Media Tuner on the Windows PC makes it a network tuner |
+| **GTMEDIA HDTV Mate USB stick** | ATSC 1.0 and 3.0 | Plugged into the Windows PC; GT Media Tuner makes it a network tuner |
+
+ATSC 3.0 audio is often AC-4, which standard Kodi can't play. The Kodi in this suite can.
+
+## What it installs
+
+On **one Windows PC**, the one that stays on:
+
+- **[Direct Tuner Recorder](https://github.com/ferrellsl/Direct-Tuner-Recorder):** records with Kodi
+  closed, and shares its timers, recordings and tuners with every Kodi in the house.
+- **[OneGuide](https://github.com/ferrellsl/OneGuide):** builds the TV guide every day, from Gracenote
+  (free account) or TVTV.us (just a ZIP code).
+- **GT Media Tuner:** puts an ADTH box or an HDTV Mate stick on the network, if you have one, with a
+  status page that shows every tuner and scans for channels.
+- **[Kodi 21.3 with AC-4 audio](https://github.com/ferrellsl/kodi-ac4)**, with
+  [Direct Tuner PVR](https://github.com/ferrellsl/Direct-Tuner-PVR) built in and turned on. Optional, for
+  a PC that's only a server.
+
+On **every other TV, phone or PC:** install [Kodi with AC-4 audio](https://github.com/ferrellsl/kodi-ac4/releases/latest)
+for Windows, Android, Fire TV or Linux. It finds the recorder by itself.
+
+On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open it once.
+
+## Tips
+
+- **Put all your tuners on the same antenna,** with a splitter (an amplified one if the signal is weak).
+  A tuner on a weaker antenna is the one that shows "No signal" when the pool picks it.
+- **Encrypted (DRM) channels** are listed with (DRM) after the name but can't play or record; choosing
+  one says which app can show it. If a station adds or drops encryption, scan for channels on that tuner
+  again and the recorder picks up the change within an hour.
+
+## Questions and problems
+
+Please [open an issue](https://github.com/ferrellsl/Direct-Tuner-Suite/issues).
+
+## Licenses
+
+Each part keeps its own license, and each release lists them. Source code for the open-source parts:
+[kodi-ac4](https://github.com/ferrellsl/kodi-ac4) (Kodi, GPL),
+[Direct-Tuner-PVR](https://github.com/ferrellsl/Direct-Tuner-PVR) (GPL) and
+[ffmpeg-ac4](https://github.com/ferrellsl/ffmpeg-ac4) (FFmpeg with AC-4 audio, LGPL).
+
+Not affiliated with SiliconDust, GTMEDIA or the Kodi project. HDHomeRun is a trademark of SiliconDust.
