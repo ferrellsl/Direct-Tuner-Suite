@@ -14,12 +14,17 @@ one stops.
 
 | Tuner | Channels | How it joins |
 |---|---|---|
-| **SiliconDust HDHomeRun** (any model) | ATSC 1.0, and ATSC 3.0 on 4K models | Found on the network; nothing to install |
+| **SiliconDust HDHomeRun** antenna models | ATSC 1.0, and ATSC 3.0 on 4K models | Found on the network; nothing to install |
 | **GTMEDIA HDTV Converter X1** | ATSC 3.0 | The GT Media Tuner app on the X1 makes it a network tuner (download in each release) |
 | **ADTH ATSC 3.0 box** | ATSC 3.0 | GT Media Tuner on the Windows PC makes it a network tuner |
 | **GTMEDIA HDTV Mate USB stick** | ATSC 1.0 and 3.0 | Plugged into the Windows PC; GT Media Tuner makes it a network tuner |
 
 ATSC 3.0 audio is often AC-4, which standard Kodi can't play. The Kodi in this suite can.
+
+**Only these four kinds of tuner work.** USB or PCIe tuners that use a Windows BDA driver (Hauppauge,
+AVerMedia and similar ATSC 1.0 sticks and cards), CableCARD and cable tuners (including the HDHomeRun
+PRIME and Ceton cards), and other network tuners won't work. The suite is for antenna TV only. **If you have any other tuner,
+don't install the suite:** keep using NextPVR, or whatever back-end you use now.
 
 ## What it installs
 
