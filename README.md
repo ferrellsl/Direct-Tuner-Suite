@@ -70,6 +70,23 @@ done. It isn't needed for any other device.
    Turn on Direct Tuner once, under **Add-ons** > **My add-ons** > **PVR clients** > **Direct Tuner PVR**;
    it then finds the recorder by itself, and **TV** has the channels and guide.
 
+## Scanning for new channels
+
+Scan again after you move or change the antenna, when a station moves or a new one goes on the air, or
+any time you just want to check for new channels.
+
+1. On the server PC, open **Start** > **GT Media Tuner** > **Scan for channels (your tuners)**. From a
+   phone or another PC, open `http://<the server PC's address>:5004/` instead.
+2. The page lists every tuner on your network. Press **Scan all**, or **Scan for channels** on one
+   tuner. A scan takes a few minutes and replaces that tuner's channel list; anyone watching through
+   that tuner may be interrupted.
+3. **ADTH box:** its channels come from the box's own scan. Run **Settings** > **Auto Scan** on the box
+   first, then press **Read the box's channel list** on the page.
+
+Kodi and the recorder pick up the new channel lists by themselves within about an hour (restart
+Direct Tuner Recorder to use them right away). The TV guide adds new channels at its next daily update,
+or straight away with **Start** > **Direct Tuner** > **Update the TV guide now**.
+
 ## Tips
 
 - **Put all your tuners on the same antenna,** with a splitter (an amplified one if the signal is weak).
