@@ -1,11 +1,11 @@
 # Direct Tuner Suite
 
-Free over-the-air TV on Windows and Kodi, from the tuners on your network: live TV, a DVR and a TV guide,
+Free over-the-air TV on Windows, from the tuners on your network: live TV, a DVR and a TV guide,
 with no subscription and no server software to piece together. One Windows setup installs everything.
 
 ## Download
 
-Get **DirectTuner-Suite-1.0.0.exe** from the [latest release](https://github.com/ferrellsl/Direct-Tuner-Suite/releases/latest).
+Get **DirectTuner-Suite-1.1.0.exe** from the [latest release](https://github.com/ferrellsl/Direct-Tuner-Suite/releases/latest).
 It runs on 64-bit Windows 10 and 11. If you have a GTMEDIA X1, download the X1 app from the same release.
 
 ## Tuners
@@ -21,7 +21,7 @@ one stops.
 | **ADTH NEXTGEN TV Box** | ATSC 1.0 and 3.0 | GT Media Tuner on the Windows PC makes it a network tuner |
 | **GTMEDIA HDTV Mate USB stick** | ATSC 1.0 and 3.0 | Plugged into the Windows PC; GT Media Tuner makes it a network tuner |
 
-ATSC 3.0 audio is often AC-4, which standard Kodi can't play. The Kodi in this suite can.
+ATSC 3.0 audio is often AC-4, which many players can't play. Direct Tuner TV, the player in this suite, can.
 
 **Only these four kinds of tuner work.** USB or PCIe tuners that use a Windows BDA driver (Hauppauge,
 AVerMedia and similar ATSC 1.0 sticks and cards), CableCARD and cable tuners (including the HDHomeRun
@@ -32,18 +32,19 @@ don't install the suite:** keep using NextPVR, or whatever back-end you use now.
 
 On **one Windows PC**, the one that stays on 24/7 as your server/DVR recorder and home for your EPG guide:
 
-- **Direct Tuner Recorder:** records with Kodi
-  closed, and shares its timers, recordings and tuners with every Kodi in the house.
+- **Direct Tuner Recorder:** records with the
+  player closed, and shares its timers, recordings and tuners with every Direct Tuner TV in the house.
 - **[OneGuide](https://github.com/ferrellsl/OneGuide):** builds the TV guide every day, from Gracenote
   (free account) or TVTV.us (just a ZIP code).
 - **GT Media Tuner:** puts an ADTH box or an HDTV Mate stick on the network, if you have one, with a
   status page that shows every tuner and scans for channels.
-- **[Kodi 21.3 with AC-4 audio](https://github.com/ferrellsl/kodi-ac4)**, with
+- **[Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4)**, a player based on Kodi 21.3, with
   Direct Tuner PVR built in and turned on, if you also
-  want to watch TV on this PC. The DVR doesn't need it: the recorder records with Kodi closed, so a PC
-  that's only your DVR server can skip Kodi.
+  want to watch TV on this PC. The DVR doesn't need it: the recorder records with the player closed, so a PC
+  that's only your DVR server can skip it. It installs beside Kodi and doesn't change it, and setup can copy your Kodi settings
+  into it.
 
-On **every other TV, phone or PC:** install [Kodi with AC-4 audio](https://github.com/ferrellsl/kodi-ac4/releases/latest)
+On **every other TV, phone or PC:** install [Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4/releases/latest)
 for Windows, Android, Fire TV or Linux, and turn on its Direct Tuner add-on. It finds the recorder by itself.
 
 On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open it once. This turns
@@ -66,7 +67,7 @@ done. It isn't needed for any other device.
    GT Media Tuner app from the release and open it once. It scans for channels and starts by itself
    whenever the X1 starts. The app uses the X1's debugging connection only to make GTMEDIA's player
    let go of the tuner.
-3. **Every other TV, phone or PC.** Install [Kodi with AC-4 audio](https://github.com/ferrellsl/kodi-ac4/releases/latest).
+3. **Every other TV, phone or PC.** Install [Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4/releases/latest).
    Turn on Direct Tuner once, under **Add-ons** > **My add-ons** > **PVR clients** > **Direct Tuner PVR**;
    it then finds the recorder by itself, and **TV** has the channels and guide.
 
@@ -83,7 +84,7 @@ any time you just want to check for new channels.
 3. **ADTH box:** its channels come from the box's own scan. Run **Settings** > **Auto Scan** on the box
    first, then press **Read the box's channel list** on the page.
 
-Kodi and the recorder pick up the new channel lists by themselves within about an hour (restart
+The player and the recorder pick up the new channel lists by themselves within about an hour (restart
 Direct Tuner Recorder to use them right away). The TV guide adds new channels at its next daily update,
 or straight away with **Start** > **Direct Tuner** > **Update the TV guide now**.
 
@@ -107,9 +108,12 @@ or straight away with **Start** > **Direct Tuner** > **Update the TV guide now**
 
 Please [open an issue](https://github.com/ferrellsl/Direct-Tuner-Suite/issues).
 
-## Licenses
+## Licenses and source code
 
-Each part keeps its own license; setup installs the license texts with it. Kodi with AC-4 audio:
-[kodi-ac4](https://github.com/ferrellsl/kodi-ac4) (GPL).
+Each part keeps its own license; setup installs the license texts with it. Direct Tuner TV is based on Kodi
+and is under the GPL. For at least three years after a release, we will give anyone who asks a complete copy of
+the source code for its GPL and LGPL parts, for no more than the cost of sending it: please
+[open an issue](https://github.com/ferrellsl/Direct-Tuner-Suite/issues).
 
-Not affiliated with SiliconDust, GTMEDIA or the Kodi project. HDHomeRun is a trademark of SiliconDust.
+Not affiliated with or endorsed by SiliconDust, GTMEDIA or the Kodi Foundation. HDHomeRun is a trademark of
+SiliconDust. Kodi is a trademark of the Kodi Foundation.
