@@ -45,7 +45,7 @@ On **one Windows PC**, the one that stays on 24/7 as your server/DVR recorder an
   into it.
 
 On **every other TV, phone or PC:** install [Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4/releases/latest)
-for Windows, Android, Fire TV or Linux, and turn on its Direct Tuner add-on. It finds the recorder by itself.
+for Windows, Android, Fire TV or Linux. It finds the recorder by itself.
 
 On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open it once. This turns
 the X1 into a network tuner for the recorder, and makes the X1's own player let go of the tuner when it's
@@ -68,8 +68,8 @@ done. It isn't needed for any other device.
    whenever the X1 starts. The app uses the X1's debugging connection only to make GTMEDIA's player
    let go of the tuner.
 3. **Every other TV, phone or PC.** Install [Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4/releases/latest).
-   Turn on Direct Tuner once, under **Add-ons** > **My add-ons** > **PVR clients** > **Direct Tuner PVR**;
-   it then finds the recorder by itself, and **TV** has the channels and guide.
+   It finds the recorder by itself, and **TV** has the channels and guide. (If **TV** is empty, check that
+   Direct Tuner is on, under **Add-ons** > **My add-ons** > **PVR clients** > **Direct Tuner PVR**.)
 
 ## Scanning for new channels
 
