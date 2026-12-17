@@ -90,6 +90,9 @@ done. It isn't needed for any other device.
 Scan again after you move or change the antenna, when a station moves or a new one goes on the air, or
 any time you just want to check for new channels.
 
+**If you have an ADTH box or an HDTV Mate stick,** setup installed GT Media Tuner on the server PC,
+with a page for all your tuners:
+
 1. On the server PC, open **Start** > **GT Media Tuner** > **Scan for channels (your tuners)**. From a
    phone or another PC, open `http://<the server PC's address>:5004/` instead.
 2. The page lists every tuner on your network. Press **Scan all**, or **Scan for channels** on one
@@ -98,11 +101,21 @@ any time you just want to check for new channels.
 3. **ADTH box:** its channels come from the box's own scan. Run **Settings** > **Auto Scan** on the box
    first, then press **Read the box's channel list** on the page.
 
+**If you have only HDHomeRun tuners and X1s,** setup skips GT Media Tuner on the PC, so there is no
+**Start** menu entry for it. Scan on each tuner instead:
+
+- **GTMEDIA X1:** open the GT Media Tuner app on the X1 and press **Scan channels**.
+- **HDHomeRun:** use its own channel scan, in the HDHomeRun app or on its web page.
+
 The player and the recorder pick up the new channel lists by themselves within about an hour (restart
 Direct Tuner Recorder to use them right away). The TV guide adds new channels at its next daily update,
 or straight away with **Start** > **Direct Tuner** > **Update the TV guide now**.
 
 ## Tips
+
+- **ATSC 3.0 channels are numbered 100 higher** than the station's ATSC 1.0 channel: the ATSC 3.0
+  version of 6.1 is **106.1**. When more than one tuner has a channel, it's listed once and played or
+  recorded on whichever tuner is free; if one is busy or has no signal, the next one is tried.
 
 - **Put all your tuners on the same antenna,** with a splitter (an amplified one if the signal is weak).
   A tuner on a weaker antenna is the one that shows "No signal" when the pool picks it. Every split
