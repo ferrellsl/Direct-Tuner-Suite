@@ -61,12 +61,26 @@ done. It isn't needed for any other device.
      setup copies it out of that file instead of including it.
    - **ADTH box:** first, on the box, turn on **Settings** > **About** > **Beta version** and install the
      update from **Check for updates**, then turn on **Settings** > **Network Tuner Function**.
-2. **Each X1.** Turn on the X1's network debugging: on the home screen, type **9 5 2 1** on the
-   remote's number keys. The X1 shows **Open Adb Debug**. (If it shows **Close Adb Debug**, it was
-   already on: type 9 5 2 1 again.) It stays on after a restart. Then install the
-   GT Media Tuner app from the release and open it once. It scans for channels and starts by itself
-   whenever the X1 starts. The app uses the X1's debugging connection only to make GTMEDIA's player
-   let go of the tuner.
+2. **Each X1.** GTMEDIA's own player on the X1 can't share its tuner over the network, so Direct Tuner
+   can't find the X1 until you install our GT Media Tuner app on it:
+   1. **Turn on the X1's network debugging.** On the home screen, type **9 5 2 1** on the remote's
+      number keys. The X1 shows **Open Adb Debug**. (If it shows **Close Adb Debug**, it was already
+      on: type 9 5 2 1 again.) It stays on after a restart. The app uses this connection only to make
+      GTMEDIA's player let go of the tuner.
+   2. **Copy the app to a USB flash drive.** On a PC, download the **GTMediaTuner-X1** `.apk` file from
+      the [latest release](https://github.com/ferrellsl/Direct-Tuner-Suite/releases/latest) and copy
+      it onto a USB flash drive.
+   3. **Install it.** Plug the flash drive into the X1's USB port. Open the **FileBrowser** app from the
+      X1's app list, open the flash drive, press **OK** twice on the `.apk` file, and choose
+      **Install**. (If the X1 asks whether to allow apps from this source, allow it.) Remove the flash
+      drive when it's done.
+   4. **Open GT Media Tuner once.** It scans for channels, and from then on it starts by itself
+      whenever the X1 starts. The recorder finds the X1 within about an hour (restart the server PC to
+      have it found right away).
+
+   To update the app later, install the newer `.apk` the same way; its settings and channels are kept.
+   If you already use ADB, you can install it from a PC instead: `adb connect <X1 address>:5555`, then
+   `adb install GTMediaTuner-X1-<version>.apk`.
 3. **Every other TV, phone or PC.** Install [Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4/releases/latest).
    It finds the recorder by itself, and **TV** has the channels and guide. (If **TV** is empty, check that
    Direct Tuner is on, under **Add-ons** > **My add-ons** > **PVR clients** > **Direct Tuner PVR**.)
