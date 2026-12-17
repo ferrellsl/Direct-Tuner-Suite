@@ -47,6 +47,18 @@ On **one Windows PC**, the one that stays on 24/7 as your server/DVR recorder an
 On **every other TV, phone or PC:** install [Direct Tuner TV](https://github.com/ferrellsl/kodi-ac4/releases/latest)
 for Windows, Android, Fire TV or Linux. It finds the recorder by itself.
 
+**Watch with Direct Tuner TV, not another Kodi.** Direct Tuner PVR, the add-on that talks to the
+recorder, comes built into Direct Tuner TV and is turned on when you install it. Another Kodi doesn't
+have it, so it doesn't see the suite's tuners, guide, timers or recordings, even on the same PC.
+
+**Keeping a Kodi-AC4 from an earlier release?** If you've customized it (a skin like Estuary MOD V2, for
+example), you can keep it: download `pvr.directtuner-21.3.2.zip` from the
+[latest release](https://github.com/ferrellsl/Direct-Tuner-Suite/releases/latest), and in Kodi go to
+**Settings** > **Add-ons** > **Install from zip file** (turn on **Unknown sources** if Kodi asks). Then
+check that **Direct Tuner PVR** is enabled under **Add-ons** > **My add-ons** > **PVR clients**. The zip
+is for Kodi 21 on 64-bit Windows. A regular Kodi from kodi.tv can use it too, but it can't play ATSC 3.0
+sound.
+
 On **each GTMEDIA X1:** install the GT Media Tuner app from the release and open it once. This turns
 the X1 into a network tuner for the recorder, and makes the X1's own player let go of the tuner when it's
 done. It isn't needed for any other device.
